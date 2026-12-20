@@ -149,6 +149,14 @@ suite when changes are pushed to the main branch.
 agronomic accuracy. Fertilizer recommendations
 require further scientific and regulatory validation.
 
+## 📚 Architecture Documentation
+
+For a detailed explanation of the system components,
+API communication, recommendation workflow, and
+deployment architecture, see:
+
+docs/architecture.md
+
 ## Author
 
 **Anand Padmarajan** · [GitHub](https://github.com/AnandPadmarajan)
