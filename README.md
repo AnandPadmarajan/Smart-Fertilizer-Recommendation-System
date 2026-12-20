@@ -1,5 +1,7 @@
 # Smart Fertilizer Recommendation System 🌱
 
+[![Python Tests](https://github.com/AnandPadmarajan/Smart-Fertilizer-Recommendation-System/actions/workflows/python-tests.yml/badge.svg)](https://github.com/AnandPadmarajan/Smart-Fertilizer-Recommendation-System/actions/workflows/python-tests.yml)
+
 **AgriDash backend | Python · FastAPI · Pandas · Docker**
 
 An educational decision-support prototype for exploring soil nutrient classifications and fertilizer calculation logic for **wheat and maize**, initially focused on **Germany**.
@@ -117,6 +119,35 @@ The separately developed **AgriDash** frontend can call the Node.js backend, whi
 - [ ] Document configuration and connect the AgriDash UI.
 - [ ] Add transparent assumptions and downloadable reports.
 - [ ] Evaluate ML only after obtaining reliable field observations and expert-validated labels.
+
+## 🧪 Automated Testing
+
+This project uses pytest and GitHub Actions
+for automated software testing.
+
+### Run Tests Locally
+
+```bash
+python -m pip install pytest httpx
+python -m pytest tests/ -v
+```
+
+### Testing Components
+
+- Nutrient deficit calculations
+- Fertilizer optimization logic
+- FastAPI health endpoint
+- Fertilizer recommendation endpoint
+- API request validation
+
+### Continuous Integration
+
+GitHub Actions automatically runs the testing
+suite when changes are pushed to the main branch.
+
+**Note:** Passing software tests does not establish
+agronomic accuracy. Fertilizer recommendations
+require further scientific and regulatory validation.
 
 ## Author
 
