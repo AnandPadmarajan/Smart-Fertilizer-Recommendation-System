@@ -1,6 +1,6 @@
 # Smart Fertilizer Recommendation System 🌱
 
-[![Python Tests](https://github.com/AnandPadmarajan/Smart-Fertilizer-Recommendation-System/actions/workflows/python-tests.yml/badge.svg)](https://github.com/AnandPadmarajan/Smart-Fertilizer-Recommendation-System/actions/workflows/python-tests.yml)
+[![Python Tests](https://github.com/AnandPadmarajan/Smart-Fertilizer-Recommendation-System)](https://github.com/AnandPadmarajan/Smart-Fertilizer-Recommendation-System/actions/workflows/python-tests.yml)
 
 **AgriDash backend | Python · FastAPI · Pandas · Docker**
 
